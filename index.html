@@ -1,83 +1,738 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0d0b12"><meta name="description" content="Ritika Poojary — software developer working across web development and AI/ML. Explore creative web experiences, projects, and research."><title>Ritika Poojary — Behind the Code</title><script src="theme.js"></script><link rel="stylesheet" href="style.css?v=white-2"><script src="script.js" defer></script></head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0b12">
+  <meta name="description" content="Ritika Poojary — AI/ML Engineer and Full Stack Developer building AI-powered applications, intelligent systems and practical web solutions.">
+  <title>Ritika Poojary — AI/ML Engineer | Full Stack Developer</title>
+
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css?v=portfolio-update-2">
+  <script src="script.js" defer></script>
+</head>
+
 <body>
+
+<!-- CINEMATIC INTRO -->
 <div id="intro" class="intro" hidden role="dialog" aria-modal="true" aria-label="Cinematic portfolio introduction">
-  <div class="cinema-top"><span>RP / AN ORIGIN STORY</span><button id="skip">Skip intro ↗</button></div>
-  <div class="scene joker-scene"><img src="joker.png" alt="Joker holding a playing card"><div class="scene-copy"><span class="eyebrow">01 / THE WILD CARD</span><h2>Every story starts<br>with a little <em>chaos.</em></h2><p>One card. An unexpected destination.</p></div></div>
-  <div class="scene sky-scene"><img class="sky-photo" src="plane-sky.png" alt="A real passenger plane flying through a blue sky above the clouds"><div class="photo-vignette"></div><div class="sky-caption eyebrow">02 / FOLLOW THE UNEXPECTED</div></div>
-  <div class="scene window-scene"><img class="passenger-photo" src="plane-passenger.png" alt="A girl looking out of a real airplane window"><div class="photo-vignette"></div><div class="window-copy"><span class="eyebrow">03 / A MESSAGE ARRIVES</span><h2>Some things find you.</h2></div></div>
-  <div class="flying-card" aria-hidden="true"><span>J<br>O<br>K<br>E<br>R</span><b>♠</b><i>★</i></div>
-  <div class="scene hacker-scene"><img src="developer.png" alt="Developer in a black hoodie working at a laptop"><div class="hacker-copy"><span class="eyebrow">04 / BEHIND THE CHAOS</span><h2>There’s a creator.</h2><p>&gt; identity resolved: Ritika Poojary<span class="cursor">_</span></p></div></div>
-  <div class="cinema-bottom"><span id="chapter">THE WILD CARD</span><span>RITIKA POOJARY / PORTFOLIO</span></div><div class="progress"><div></div></div>
-</div>
-<div id="site">
-<header><a class="logo" href="#home" aria-label="Ritika Poojary home">r<span>p</span><i>®</i></a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#publications">Journal</a></nav><div class="header-actions"><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false" title="Switch to light theme"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg></button><a class="contact-link" href="#contact">Let’s talk <span>↗</span></a></div></header>
-<main><section class="hero" id="home"><div class="hero-grid"></div><img class="hero-image" src="developer.png" alt="Hooded creator behind a laptop"><div class="hero-shade"></div><div class="hero-content"><div class="eyebrow"><span class="status-dot"></span> SOFTWARE DEVELOPER / WEB & AI/ML</div><p class="intro-line">Not everything is as it seems.</p><h1>Behind the chaos.<br><span>Beyond the code.</span></h1><p class="hero-description">I’m <strong>Ritika Poojary.</strong> I build thoughtful web experiences<br class="desktop-break"> and real-world AI/ML applications.</p><div class="hero-actions"><a class="primary-button" href="Ritika-Poojary-CV.pdf" download="Ritika-Poojary-CV.pdf">Download my CV <span aria-hidden="true">↓</span></a><button class="replay" id="replay"><span>▷</span> Play the origin story <small>16 SEC</small></button></div></div><div class="hero-bottom"><span>BASED IN NAVI MUMBAI, INDIA</span><a href="#about">SCROLL TO DISCOVER ↓</a><span class="hero-coordinate">19.0330° N / 73.0297° E</span></div></section>
-<div class="marquee" aria-hidden="true">CREATIVE MIND <span>✳</span> CLEAN CODE <span>✳</span> UNEXPECTED EXPERIENCES <span>✳</span> ENDLESS CURIOSITY <span>✳</span></div>
-  <section id="about">
-  <h2>About me</h2>
-  <div class="about-text"><p>I’m Ritika Poojary, a software developer with hands-on experience in web development and AI/ML applications. I work with Python, JavaScript, SQL, HTML, and CSS to build useful, interactive software.
 
-My experience spans machine learning, computer vision, image and video processing, OCR, and API development. From business applications to real-time detection systems, I enjoy turning complex requirements into practical solutions.
+  <div class="cinema-top">
+    <span>RP / AN ORIGIN STORY</span>
+    <button id="skip">Skip intro</button>
+  </div>
 
-I’ve worked on building, testing, debugging, and deploying software and AI solutions, combining a creative approach with careful implementation.</p></div>
-</section>
-    <section id="education">
-  <h2>Education</h2>
-  <div class="education-timeline">
-    <div class="edu-card">
-      <h3>B.E. in Computer Science & Engineering</h3>
-      <p>SIES Graduate School of Technology, Mumbai (2021 – 2025)</p>
-      <p>CGPA: 8.50 / 10</p>
-      <span class="edu-highlight">Specialization: Internet of Things & Cyber Security Including Block Chain Technology </span>
-    </div>
-    <div class="edu-card">
-      <h3>Higher Secondary Education (HSC)</h3>
-      <p>JVM New English School & Jr. College, Thane (2019 – 2021)</p>
-      <p> 12th | MSBSHSE | Percentage: 86.67 / 100</p>
+  <div class="scene joker-scene">
+    <img src="joker.png" alt="Joker holding a playing card">
+    <div class="scene-copy">
+      <span class="eyebrow">01 / THE WILD CARD</span>
+      <h2>Every story starts<br>with a little <em>chaos.</em></h2>
+      <p>One card. An unexpected destination.</p>
     </div>
   </div>
-</section>
-<section id="skills"><h2>Skills</h2><div class="skills-category"><h3>Programming & Web</h3><div class="skills-list"><div class="skill">Python</div><div class="skill">JavaScript</div><div class="skill">HTML</div><div class="skill">CSS</div><div class="skill">SQL</div></div></div><div class="skills-category"><h3>AI & Machine Learning</h3><div class="skills-list"><div class="skill">Machine Learning</div><div class="skill">Deep Learning</div><div class="skill">Computer Vision</div><div class="skill">OCR</div></div></div><div class="skills-category"><h3>Generative AI</h3><div class="skills-list"><div class="skill">LLMs</div><div class="skill">Prompt Engineering</div><div class="skill">Gemini</div></div></div><div class="skills-category"><h3>Libraries & Data</h3><div class="skills-list"><div class="skill">PyTorch</div><div class="skill">OpenCV</div><div class="skill">Pandas</div><div class="skill">NumPy</div></div></div><div class="skills-category"><h3>Application Development</h3><div class="skills-list"><div class="skill">Flask</div><div class="skill">Angular</div><div class="skill">Bootstrap</div><div class="skill">API Development</div></div></div><div class="skills-category"><h3>Tools & Workflow</h3><div class="skills-list"><div class="skill">Roboflow</div><div class="skill">Visual Studio Code</div><div class="skill">Git</div><div class="skill">GitHub</div></div></div></section>
-<section id="experience"><h2>Work experience</h2>
-  <article class="experience-card"><div class="experience-heading"><div><h3>AI/ML Intern</h3><p class="company">Aryahs World Infotech</p></div><span class="work-date">May 2026 – September 2026</span></div>
-    <ul><li>Collected, prepared, and annotated datasets; preprocessed data and trained, tested, and evaluated machine learning models.</li><li>Worked on image/video processing, OCR, and computer vision solutions, integrating Python-based ML APIs with software applications.</li><li>Assisted with debugging, optimization, testing, and deployment of AI-based solutions.</li></ul>
-  </article>
-  <article class="experience-card"><div class="experience-heading"><div><h3>Junior Software Developer</h3><p class="company">Advin Softwares Pvt. Ltd.</p></div><span class="work-date">October 2025 – January 2026</span></div>
-    <ul><li>Developed CRM, ERP, and HRMS modules, including Sales Order, Job WorkOut (Billing), and Shift Master, using Angular, Bootstrap, and CSS.</li><li>Configured the UIC framework for dynamic forms, tables, and modals, and implemented client-specific customizations.</li><li>Created backend tables and stored procedures for module workflows and reporting; collaborated through GitHub on version control and feature integration.</li><li>Participated in requirement discussions, testing, bug fixes, and deployment.</li></ul>
-  </article>
+
+  <div class="scene sky-scene">
+    <img class="sky-photo" src="plane-sky.png" alt="A passenger plane flying through a blue sky above the clouds">
+    <div class="photo-vignette"></div>
+    <div class="sky-caption eyebrow">02 / FOLLOW THE UNEXPECTED</div>
+  </div>
+
+  <div class="scene window-scene">
+    <img class="passenger-photo" src="plane-passenger.png" alt="A passenger looking out of an airplane window">
+    <div class="photo-vignette"></div>
+    <div class="window-copy">
+      <span class="eyebrow">03 / A MESSAGE ARRIVES</span>
+      <h2>Some things find you.</h2>
+    </div>
+  </div>
+
+  <div class="flying-card" aria-hidden="true">
+    <span>J<br>O<br>K<br>E<br>R</span>
+    <b>♠</b>
+    <i>★</i>
+  </div>
+
+  <div class="scene hacker-scene">
+    <img src="developer.png" alt="Developer working at a laptop">
+    <div class="hacker-copy">
+      <span class="eyebrow">04 / BEHIND THE CHAOS</span>
+      <h2>There’s a creator.</h2>
+      <p>&gt; identity resolved: Ritika Poojary<span class="cursor">_</span></p>
+    </div>
+  </div>
+
+  <div class="cinema-bottom">
+    <span id="chapter">THE WILD CARD</span>
+    <span>RITIKA POOJARY / PORTFOLIO</span>
+  </div>
+
+  <div class="progress"><div></div></div>
+</div>
+
+<div id="site">
+
+<!-- HEADER -->
+<header>
+  <a class="logo" href="#home" aria-label="Ritika Poojary home">
+    r<span>p</span><i>®</i>
+  </a>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#projects">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Journal</a>
+  </nav>
+
+  <div class="header-actions">
+    <button
+      id="theme-toggle"
+      class="theme-toggle"
+      type="button"
+      aria-label="Switch to light theme"
+      aria-pressed="false"
+      title="Switch to light theme"
+    >
+      <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+      </svg>
+
+      <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>
+      </svg>
+    </button>
+
+    <a class="contact-link" href="#contact">
+      Let’s talk <span>↗</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+
+  <div class="hero-grid"></div>
+
+  <img
+    class="hero-image"
+    src="developer.png"
+    alt="Developer working behind a laptop"
+  >
+
+  <div class="hero-shade"></div>
+
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      <span class="status-dot"></span>
+      AI/ML ENGINEER / FULL STACK DEVELOPER
+    </div>
+
+    <p class="intro-line">Not everything is as it seems.</p>
+
+    <h1>
+      Behind the chaos.<br>
+      <span>Beyond the code.</span>
+    </h1>
+
+    <p class="hero-description">
+      I’m <strong>Ritika Poojary.</strong>
+      I build AI-powered applications, intelligent systems
+      and practical web solutions.
+    </p>
+
+    <div class="hero-actions">
+
+      <a
+        class="primary-button"
+        href="RESUME_RITIKA_RAMESH_POOJARY.pdf"
+        download="Ritika-Poojary-CV.pdf"
+      >
+        Download my CV
+      </a>
+
+      <button class="replay" id="replay">
+        <span>▷</span>
+        Play the origin story
+        <small>16 SEC</small>
+      </button>
+
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <span>BASED IN NAVI MUMBAI, INDIA</span>
+    <a href="#about">SCROLL TO DISCOVER</a>
+    <span class="hero-coordinate">19.0330° N / 73.0297° E</span>
+  </div>
+
 </section>
 
+<!-- MARQUEE -->
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
 
- 
+    <div class="marquee-group">
+      <b>AI-POWERED SOLUTIONS</b><span>✳</span>
+      <b>CLEAN CODE</b><span>✳</span>
+      <b>FULL STACK DEVELOPMENT</b><span>✳</span>
+      <b>INTELLIGENT SYSTEMS</b><span>✳</span>
+      <b>ENDLESS CURIOSITY</b><span>✳</span>
+    </div>
+
+    <!-- Duplicate group: makes the loop seamless -->
+    <div class="marquee-group">
+      <b>AI-POWERED SOLUTIONS</b><span>✳</span>
+      <b>CLEAN CODE</b><span>✳</span>
+      <b>FULL STACK DEVELOPMENT</b><span>✳</span>
+      <b>INTELLIGENT SYSTEMS</b><span>✳</span>
+      <b>ENDLESS CURIOSITY</b><span>✳</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+<!-- ABOUT -->
+<section id="about">
+
+  <h2>About me</h2>
+
+  <div class="about-text">
+
+    <p class="about-lead">
+      I’m <strong>Ritika Poojary</strong>, an AI/ML Engineer and
+      Full Stack Developer who turns ideas into working,
+      intelligent software.
+    </p>
+
+    <p>
+      My work spans <span class="hl">Python</span>,
+      <span class="hl">JavaScript</span>, <span class="hl">React</span>,
+      <span class="hl">Angular</span> and <span class="hl">SQL</span>,
+      along with machine learning, deep learning,
+      <span class="hl">computer vision</span> and
+      <span class="hl">Generative AI</span>. I have worked on image and
+      video processing, OCR, LLM-based applications, API development
+      and database-driven applications.
+    </p>
+
+    <p>
+      From building an <span class="hl">AI-powered business intelligence
+      agent</span> to developing computer vision applications and full
+      stack web solutions, I focus on translating requirements into
+      functional, well-integrated software.
+    </p>
+
+    <p>
+      I have also worked on independent client development, taking part
+      in implementation, integration, testing and delivery. I enjoy
+      learning new technologies and applying them to solve practical
+      problems.
+    </p>
+
+    <div class="about-chips" aria-hidden="true">
+      <span>Computer Vision</span>
+      <span>RAG</span>
+      <span>AI Agents</span>
+      <span>FastAPI</span>
+      <span>React</span>
+    </div>
+
+  </div>
+
+  <aside class="about-terminal" aria-label="Developer profile card">
+
+    <div class="float-badge badge-one" aria-hidden="true">AI / ML</div>
+    <div class="float-badge badge-two" aria-hidden="true">Full Stack</div>
+
+    <div class="term-bar">
+      <i></i><i></i><i></i>
+      <span>ritika.py</span>
+    </div>
+
+    <pre class="term-body"><code><span class="line" style="--n:13;--d:.2s"><span class="k">class</span> <span class="f">Ritika</span>:</span>
+<span class="line" style="--n:27;--d:.9s">    role = <span class="s">"AI/ML Engineer"</span></span>
+<span class="line" style="--n:33;--d:1.6s">    also = <span class="s">"Full Stack Developer"</span></span>
+<span class="line" style="--n:42;--d:2.3s">    stack = [<span class="s">"Python"</span>, <span class="s">"Machine Learning"</span>, <span class="s">"JavaScript"</span>, <span class="s">"SQL"</span>]</span>
+<span class="line" style="--n:39;--d:3.0s">    focus = [<span class="s">"Vision"</span>, <span class="s">"RAG"</span>, <span class="s">"Agents"</span>]</span>
+<span class="line" style="--n:35;--d:3.7s">    based_in = <span class="s">"Navi Mumbai, India"</span></span>
+<span class="line last" style="--n:38;--d:4.4s">    status = <span class="s">"building the unexpected"</span></span></code></pre>
+
+  </aside>
+
+  <div class="about-stats">
+    <div class="stat"><b>3</b><span>Publications</span></div>
+    <div class="stat"><b>8.50</b><span>CGPA</span></div>
+  </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+
+  <h2>Education</h2>
+
+  <div class="education-timeline">
+
+    <div class="edu-card">
+      <h3>B.E. in Computer Science &amp; Engineering</h3>
+      <p>SIES Graduate School of Technology, Mumbai (2021 – 2025)</p>
+      <p>CGPA: 8.50 / 10</p>
+      <span class="edu-highlight">
+        Specialization: Internet of Things &amp; Cyber Security
+        Including Blockchain Technology
+      </span>
+    </div>
+
+    <div class="edu-card">
+      <h3>Higher Secondary Education (HSC)</h3>
+      <p>JVM New English School &amp; Jr. College (2019 – 2021)</p>
+      <p>12th | MSBSHSE | Percentage: 86.67%</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+  <h2>Technical Skills</h2>
+
+  <div class="skills-category">
+    <h3>Programming Languages</h3>
+    <div class="skills-list">
+      <div class="skill">Python</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">SQL</div>
+    </div>
+  </div>
+
+  <div class="skills-category">
+    <h3>Frontend Development</h3>
+    <div class="skills-list">
+      <div class="skill">React</div>
+      <div class="skill">Angular</div>
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">Bootstrap</div>
+      <div class="skill">Vite</div>
+    </div>
+  </div>
+
+  <div class="skills-category">
+    <h3>Backend &amp; Application Development</h3>
+    <div class="skills-list">
+      <div class="skill">FastAPI</div>
+      <div class="skill">Flask</div>
+      <div class="skill">REST APIs</div>
+      <div class="skill">Pydantic</div>
+      <div class="skill">SQLite</div>
+      <div class="skill">Firebase</div>
+    </div>
+  </div>
+
+  <div class="skills-category">
+    <h3>AI &amp; Machine Learning</h3>
+    <div class="skills-list">
+      <div class="skill">Machine Learning</div>
+      <div class="skill">Deep Learning</div>
+      <div class="skill">Computer Vision</div>
+      <div class="skill">Image Processing</div>
+      <div class="skill">Video Processing</div>
+      <div class="skill">OCR</div>
+      <div class="skill">YOLO</div>
+      <div class="skill">ResNet</div>
+    </div>
+  </div>
+
+  <div class="skills-category">
+    <h3>Generative AI &amp; Agentic AI</h3>
+    <div class="skills-list">
+      <div class="skill">LLMs</div>
+      <div class="skill">RAG</div>
+      <div class="skill">LangChain</div>
+      <div class="skill">LangGraph</div>
+      <div class="skill">AI Agents</div>
+      <div class="skill">Prompt Engineering</div>
+      <div class="skill">Groq API</div>
+      <div class="skill">Gemini API</div>
+    </div>
+  </div>
+
+  <div class="skills-category">
+    <h3>Libraries &amp; Data</h3>
+    <div class="skills-list">
+      <div class="skill">PyTorch</div>
+      <div class="skill">OpenCV</div>
+      <div class="skill">Pandas</div>
+      <div class="skill">NumPy</div>
+      <div class="skill">Plotly</div>
+    </div>
+  </div>
+
+  <div class="skills-category">
+    <h3>Tools &amp; Workflow</h3>
+    <div class="skills-list">
+      <div class="skill">Git</div>
+      <div class="skill">GitHub</div>
+      <div class="skill">Roboflow</div>
+      <div class="skill">Google Colab</div>
+      <div class="skill">VS Code</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+
+  <h2>Experience</h2>
+
+  <!-- AI/ML EXPERIENCE -->
+  <article class="experience-card">
+
+    <div class="experience-heading">
+      <div>
+        <h3>AI/ML Intern</h3>
+        <p class="company">Aryahs World Infotech</p>
+      </div>
+      <span class="work-date">May 2026 – November 2026</span>
+    </div>
+
+    <ul>
+      <li>
+        Collected, prepared and annotated datasets; performed
+        preprocessing and supported the training, testing and
+        evaluation of machine learning models.
+      </li>
+      <li>
+        Worked on computer vision, image and video processing,
+        and OCR-based solutions using Python and relevant ML
+        libraries.
+      </li>
+      <li>
+        Integrated Python-based machine learning components
+        and APIs into application workflows.
+      </li>
+      <li>
+        Contributed to debugging, model optimization, testing
+        and deployment of AI-based applications.
+      </li>
+    </ul>
+
+  </article>
+
+  <!-- SOFTWARE DEVELOPMENT EXPERIENCE -->
+  <article class="experience-card">
+
+    <div class="experience-heading">
+      <div>
+        <h3>Junior Software Developer</h3>
+        <p class="company">Advin Softwares Pvt. Ltd.</p>
+      </div>
+      <span class="work-date">October 2025 – January 2026</span>
+    </div>
+
+    <ul>
+      <li>
+        Developed and enhanced CRM, ERP and HRMS modules,
+        including Sales Order, Job WorkOut (Billing) and
+        Shift Master, using Angular, Bootstrap and CSS.
+      </li>
+      <li>
+        Configured the UIC framework to build dynamic forms,
+        tables and modals, and implemented client-specific
+        application customizations.
+      </li>
+      <li>
+        Created backend database tables and stored procedures
+        to support module workflows and reporting requirements.
+      </li>
+      <li>
+        Used GitHub for version control, code merging and
+        feature integration while collaborating on development
+        tasks.
+      </li>
+      <li>
+        Participated in requirement discussions, testing,
+        debugging and deployment activities.
+      </li>
+    </ul>
+
+  </article>
+
+  <!-- FREELANCE EXPERIENCE -->
+  <article class="experience-card">
+
+    <div class="experience-heading">
+      <div>
+        <h3>Freelance Full Stack Developer</h3>
+        <p class="company">Independent Client Project</p>
+      </div>
+      <span class="work-date">Freelance</span>
+    </div>
+
+    <ul>
+      <li>
+        Developed a client website using React and Vite,
+        translating project requirements into responsive
+        frontend components and application features.
+      </li>
+      <li>
+        Integrated Firebase Authentication and Firestore
+        database operations to support application functionality.
+      </li>
+      <li>
+        Worked across implementation, API integration,
+        testing, debugging and project delivery.
+      </li>
+    </ul>
+
+  </article>
+
+</section>
+
+<!-- PROJECTS -->
 <section id="projects">
-  <h2>My Projects</h2>
+
+  <h2>Selected Projects</h2>
 
   <div class="projects-grid">
 
-    <!-- Food Detection -->
+    <!-- INSIGHTPILOT AI -->
     <article class="project-card">
-      <img src="food.png" alt="Indian Food Detection using YOLOv11">
+
+      <img
+        src="insightpilot.png"
+        alt="InsightPilot AI business intelligence application"
+        loading="lazy"
+      >
 
       <div class="project-info">
-        <h3>Food Detection</h3>
-        <p class="project-subtitle">Real-Time Indian Food Detection</p>
 
-        <p>
-          A YOLOv11 Medium system that detects and localizes multiple
-          food items across 11 Indian food categories. Built with
-          Roboflow annotations and Albumentations, using an augmented
-          dataset of 1,731 images.
+        <span class="project-kicker">AI AGENTS / BUSINESS INTELLIGENCE</span>
+
+        <h3>InsightPilot AI</h3>
+
+        <p class="project-subtitle">
+          AI-Powered Business Intelligence Agent
         </p>
 
         <p>
-          Class-specific confidence thresholds refine predictions.
-          An OpenCV annotation tool captures user corrections for a
-          feedback dataset and periodic retraining.
+          Developed an AI-powered business intelligence agent
+          that converts natural-language business questions
+          into database operations, analytical results and
+          interactive visualizations.
+        </p>
+
+        <p>
+          Integrated an LLM with LangGraph and LangChain to
+          interpret user queries, inspect database schemas
+          and select appropriate tools. Implemented a
+          structured workflow involving schema inspection,
+          SQL execution, result analysis and chart generation.
+        </p>
+
+        <p>
+          Built database tools for SELECT queries and
+          controlled INSERT, UPDATE and DELETE operations
+          through a proposal-and-confirmation workflow.
+          Users can review proposed changes and confirm
+          or cancel them before execution.
+        </p>
+
+        <p>
+          Developed a FastAPI backend with SQLite, Pydantic
+          and SQL validation. Integrated Pandas for data
+          analysis and Plotly for interactive charts.
+          Added persistent conversations, multiple chat
+          sessions and execution-step visibility in the
+          React-based interface.
+        </p>
+
+        <div class="tech-tags">
+          <span>Python</span>
+          <span>LangGraph</span>
+          <span>LangChain</span>
+          <span>Groq API</span>
+          <span>FastAPI</span>
+          <span>React</span>
+          <span>SQLite</span>
+          <span>SQL</span>
+          <span>Pydantic</span>
+          <span>Pandas</span>
+          <span>Plotly</span>
+        </div>
+
+        <div class="project-buttons">
+          <a
+            href="https://github.com/webritgithub/InsightPilot-AI"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- CIVIC ISSUE DETECTION -->
+    <article class="project-card">
+
+      <img
+        src="city_voice.png"
+        alt="City Voice civic issue classification application"
+        loading="lazy"
+      >
+
+      <div class="project-info">
+
+        <span class="project-kicker">COMPUTER VISION / MAY – JUNE 2026</span>
+
+        <h3>City Voice</h3>
+
+        <p class="project-subtitle">
+          AI-Powered Civic Issue Detection
+        </p>
+
+        <p>
+          Developed an 8-class civic issue image classification
+          system using transfer learning with an ImageNet-
+          pretrained ResNet18 backbone and CBAM channel and
+          spatial attention.
+        </p>
+
+        <p>
+          Implemented multi-zoom inference, majority voting
+          and confidence-based tie handling to improve
+          classification when relevant objects appear at
+          different positions and scales.
+        </p>
+
+        <p>
+          Exported the trained model to ONNX and integrated
+          inference through ONNX Runtime with a Flask
+          web application.
+        </p>
+
+        <div class="tech-tags">
+          <span>Python</span>
+          <span>PyTorch</span>
+          <span>ResNet18</span>
+          <span>CBAM</span>
+          <span>OpenCV</span>
+          <span>ONNX Runtime</span>
+          <span>Flask</span>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- COMPANY POLICY ASSISTANT -->
+    <article class="project-card">
+
+      <img
+        src="rag.png"
+        alt="Company Policy Assistant document question-answering application"
+        loading="lazy"
+      >
+
+      <div class="project-info">
+
+        <span class="project-kicker">GENERATIVE AI / RAG</span>
+
+        <h3>Company Policy Assistant</h3>
+
+        <p class="project-subtitle">
+          Retrieval-Augmented Generation Application
+        </p>
+
+        <p>
+          Developed a document-based AI assistant that answers
+          employee questions using information retrieved
+          from company handbook documents.
+        </p>
+
+        <p>
+          Integrated LangChain and a Gemini API-based
+          language model with a retrieval workflow to
+          identify relevant document context before
+          generating responses.
+        </p>
+
+        <p>
+          Built document processing, similarity-based
+          retrieval and context-grounded response generation
+          through a Flask API, with handling for questions
+          that lack relevant supporting information.
+        </p>
+
+        <div class="tech-tags">
+          <span>Python</span>
+          <span>LangChain</span>
+          <span>RAG</span>
+          <span>Gemini API</span>
+          <span>Flask</span>
+        </div>
+
+        <div class="project-buttons">
+          <a
+            href="https://github.com/webritgithub/company-policy-assistant"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- FOOD DETECTION -->
+    <article class="project-card">
+
+      <img
+        src="food.png"
+        alt="Indian Food Detection using YOLOv11"
+        loading="lazy"
+      >
+
+      <div class="project-info">
+
+        <span class="project-kicker">OBJECT DETECTION</span>
+
+        <h3>Food Detection</h3>
+
+        <p class="project-subtitle">
+          Real-Time Indian Food Detection
+        </p>
+
+        <p>
+          Developed a YOLOv11 Medium-based system to detect
+          and localize multiple food items across 11 Indian
+          food categories. Used Roboflow annotations and
+          Albumentations with an augmented dataset of
+          1,731 images.
+        </p>
+
+        <p>
+          Implemented class-specific confidence thresholds
+          to refine predictions. Built an OpenCV annotation
+          tool to capture user corrections for a feedback
+          dataset and periodic retraining.
         </p>
 
         <p class="project-results">
-          mAP@50: <strong>75.5% validation</strong> ·
+          mAP@50:
+          <strong>75.5% validation</strong> ·
           <strong>60.7% test</strong>
         </p>
 
@@ -91,37 +746,40 @@ I’ve worked on building, testing, debugging, and deploying software and AI sol
           <span>Google Colab</span>
         </div>
 
-        <div class="project-buttons">
-          <!-- <a href="YOUR_FOOD_DETECTION_GITHUB_URL"
-             target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a> -->
-        </div>
       </div>
     </article>
 
     <!-- MEDM -->
     <article class="project-card">
-      <img src="MEDM.png" alt="MEDM emergency monitoring dashboard">
+
+      <img
+        src="MEDM.png"
+        alt="MEDM emergency monitoring dashboard"
+        loading="lazy"
+      >
 
       <div class="project-info">
+
+        <span class="project-kicker">VIDEO ANALYTICS / COMPUTER VISION</span>
+
         <h3>MEDM</h3>
+
         <p class="project-subtitle">
           Medical Emergency &amp; Weapon Detection
         </p>
 
         <p>
-          A real-time monitoring prototype combining X3D fall
-          recognition with YOLO pose tracking. Sustained stillness
-          after a fall advances a timer before the system escalates
-          to an emergency status.
+          Developed a real-time monitoring prototype combining
+          X3D fall recognition with YOLO pose tracking.
+          Sustained stillness after a fall advances a timer
+          before the system escalates to an emergency status.
         </p>
 
         <p>
-          A custom YOLO detector adds weapon detection alongside
-          person, crowd, vehicle, and motion analysis. A Flask
-          dashboard displays live detection results, with CPU or
-          CUDA inference support.
+          Integrated a custom YOLO detector for weapon
+          detection alongside person, crowd, vehicle and
+          motion analysis. A Flask dashboard displays
+          detection results with CPU or CUDA inference support.
         </p>
 
         <div class="tech-tags">
@@ -134,140 +792,219 @@ I’ve worked on building, testing, debugging, and deploying software and AI sol
           <span>Flask</span>
         </div>
 
-        <div class="project-buttons">
-          <!-- <a href="https://github.com/webritgithub/MEDM"
-             target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a> -->
-        </div>
       </div>
     </article>
 
-    <!-- City Voice -->
+    <!-- HORROR ADVENTURE -->
     <article class="project-card">
-      <img src="city_voice.png" alt="City Voice civic issue detection application">
+
+      <img
+        src="horror.png"
+        alt="Text-based Horror Adventure Game"
+        loading="lazy"
+      >
 
       <div class="project-info">
-        <span class="project-kicker">MAY – JUNE 2026</span>
-        <h3>City Voice</h3>
+
+        <h3>Text-Based Horror Adventure Game</h3>
+
         <p class="project-subtitle">
-          AI-Powered Civic Issue Detection
+          Interactive JavaScript Game
         </p>
 
         <p>
-          Classifies uploaded images into 12 categories covering
-          civic issues, normal conditions, and irrelevant images.
-          Uses an ImageNet-pretrained ResNet18 backbone with CBAM
-          channel and spatial attention.
+          Built an interactive text-based horror game
+          featuring immersive storytelling, user choices
+          and multiple branching paths.
+        </p>
+
+        <div class="tech-tags">
+          <span>JavaScript</span>
+          <span>HTML</span>
+          <span>CSS</span>
+        </div>
+
+        <div class="project-buttons">
+          <a
+            href="https://webritgithub.github.io/text_adventure_using_javascript"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Live Demo
+          </a>
+
+          <a
+            href="https://github.com/webritgithub/text_adventure_using_javascript"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- FAKE MEDICINE DETECTION -->
+    <article class="project-card">
+
+      <img
+        src="medicine.png"
+        alt="Fake Medicine Detection using Blockchain"
+        loading="lazy"
+      >
+
+      <div class="project-info">
+
+        <h3>Fake Medicine Detection using Blockchain</h3>
+
+        <p class="project-subtitle">
+          Blockchain-Based Medicine Verification
         </p>
 
         <p>
-          Multi-zoom crops, majority voting, confidence-based tie
-          resolution, and a targeted rescue rule handle difficult
-          scenes. Exported to ONNX for inference through ONNX
-          Runtime and a Flask web application.
+          Developed a blockchain-based platform concept
+          for medicine verification and supply-chain
+          traceability, supporting transparency in
+          pharmaceutical product tracking.
+        </p>
+
+        <div class="tech-tags">
+          <span>Blockchain</span>
+          <span>Web Development</span>
+        </div>
+
+        <div class="project-buttons">
+          <a
+            href="https://webritgithub.github.io/Fake-medicine-detection-using-Blockchain"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Live Demo
+          </a>
+
+          <a
+            href="https://github.com/webritgithub/Fake-medicine-detection-using-Blockchain"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- MACHINE LEARNING DOC-CHAT -->
+    <article class="project-card">
+
+      <img
+        src="docchat.png"
+        alt="Machine Learning Doc-Chat application"
+        loading="lazy"
+      >
+
+      <div class="project-info">
+
+        <h3>Machine Learning Doc-Chat</h3>
+
+        <p class="project-subtitle">
+          ML-Based Health Prediction Chatbot
+        </p>
+
+        <p>
+          Developed a machine learning-based health chatbot
+          that predicts possible diseases from user-selected
+          symptoms using SVM, Random Forest and Naive Bayes.
+          The application also provides general medication,
+          workout and diet suggestions.
         </p>
 
         <div class="tech-tags">
           <span>Python</span>
-          <span>PyTorch</span>
-          <span>ResNet18</span>
-          <span>CBAM</span>
-          <span>ONNX Runtime</span>
-          <span>Flask</span>
+          <span>Machine Learning</span>
+          <span>SVM</span>
+          <span>Random Forest</span>
+          <span>Naive Bayes</span>
         </div>
 
-        <div class="project-buttons">
-          <!-- <a href="YOUR_CITY_VOICE_GITHUB_URL"
-             target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a> -->
-        </div>
-      </div>
-    </article>
-
-    <!-- Text-based Horror Adventure Game -->
-    <article class="project-card">
-      <img src="horror.png" alt="Text-based Horror Adventure Game">
-
-      <div class="project-info">
-        <h3>Text-based Horror Adventure Game</h3>
-        <p>
-          Interactive text-based horror game with immersive
-          storytelling and multiple branching paths.
-        </p>
-
-        <div class="project-buttons">
-          <a href="https://webritgithub.github.io/text_adventure_using_javascript"
-             target="_blank" rel="noopener noreferrer">
-            Live Demo
-          </a>
-          <a href="https://github.com/webritgithub/text_adventure_using_javascript"
-             target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Fake Medicine Detection -->
-    <article class="project-card">
-      <img src="medicine.png" alt="Fake Medicine Detection using Blockchain">
-
-      <div class="project-info">
-        <h3>Fake Medicine Detection using Blockchain</h3>
-        <p>
-          Blockchain-based platform ensuring transparency in the
-          drug supply chain by verifying and tracking medicines,
-          protecting consumers and supporting trust in healthcare.
-        </p>
-
-        <div class="project-buttons">
-          <a href="https://webritgithub.github.io/Fake-medicine-detection-using-Blockchain"
-             target="_blank" rel="noopener noreferrer">
-            Live Demo
-          </a>
-          <a href="https://github.com/webritgithub/Fake-medicine-detection-using-Blockchain"
-             target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Machine Learning Doc-Chat -->
-    <article class="project-card">
-      <img src="docchat.png" alt="Machine Learning Doc-Chat">
-
-      <div class="project-info">
-        <h3>Machine Learning Doc-Chat</h3>
-        <p>
-          ML-based health chatbot predicting diseases based on
-          user-selected symptoms using SVM, Random Forest, and
-          Naive Bayes. Provides basic medication, workout, and
-          diet suggestions.
-        </p>
       </div>
     </article>
 
   </div>
+
 </section>
 
-<section id="certifications"><h2>Certifications</h2><div class="education-timeline"><article class="edu-card"><h3>Web Development</h3><p>CodSoft · 20 February 2024</p></article><article class="edu-card"><h3>Python Fundamentals for Beginners</h3><p>Codchef · 13 June 2024</p></article></div></section>
+<!-- CERTIFICATIONS -->
+<!-- CERTIFICATIONS -->
+<section id="certifications">
 
+  <h2>Certifications</h2>
+
+  <div class="education-timeline">
+
+    <article class="edu-card">
+      <h3>Microsoft Applied Skills: Get Started Developing Agents in Microsoft Foundry</h3>
+      <p>Microsoft</p>
+      <a
+        class="cert-link"
+        href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flearn.microsoft.com%2Fapi%2Fcredentials%2Fshare%2Fen-in%2FPoojaryRitikaRamesh-3908%2FFD927494B99FA284%3FsharingId&urlhash=CN3f&mt=rzlAaKgJKH9Hvzn73xy8V3x2vL18gO9msKziEW5pRwcPxcpFz_iUDGA4JtTXktbEyrUf7J84lSp9l8WhUxkGKFuVP_3mIU7Jv0pNg4V9xRswVywEWs_RxaXiI8lcJ_lTVPq-d4XPxr-86Li0BtRffJH-qEEcNyBVlpJnmqE16fkTbSYUZ286MEi1rAxe&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BQZoDcU99R0mFR6Xex3PymA%3D%3D"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Credential
+      </a>
+    </article>
+
+    <article class="edu-card">
+      <h3>AI Agents Fundamentals</h3>
+      <p>Hugging Face</p>
+      <a
+        class="cert-link"
+        href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fhuggingface.co%2Fdatasets%2Fagents-course%2Fcertificates%2Fresolve%2Fmain%2Fcertificates%2Fritikapoojary%2F2026-11-15.png&urlhash=QZRZ&mt=NfjkYG-tQm_x2br9mIkNZ5xusWLFeYZ0pTiuPzl7XCneLGUbo72wFhXXUvRzHx6Z3uVR43CckwtCe6ApWavmJvAee1MBsnRBPB_xtEwGLK_ZPLboxcGW2lx02TuE4tc8ohPiE577xP_dF1YpJW2VL1Q88laz17IRd44mLes1nYOnuxmhJJy4CUL0w8eO&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_certifications_details%3BQZoDcU99R0mFR6Xex3PymA%3D%3D"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Certificate
+      </a>
+    </article>
+
+    <article class="edu-card">
+      <h3>Web Development</h3>
+      <p>CodSoft · 20 February 2024</p>
+      <a
+        class="cert-link"
+        href="https://drive.google.com/file/d/1t0hsEDIOZDhF5PjoHX2m7swbbZGn7Qe9/view?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Certificate
+      </a>
+    </article>
+
+  </div>
+
+</section>
+
+<!-- PUBLICATIONS -->
 <section id="publications">
+
   <h2>Research &amp; Publications</h2>
 
-  <!-- SAFEConnect Research Paper -->
+  <!-- SAFECONNECT -->
   <div class="publication-card">
-    <img src="research.png"
-         alt="SAFEConnect research paper"
-         loading="lazy">
+
+    <img
+      src="research.png"
+      alt="SAFEConnect research paper"
+      loading="lazy"
+    >
 
     <div class="publication-content">
+
       <h3>
-        SAFEConnect: A Dual-Function Emergency Alert System Using
-        Arduino Nano, GPS, and GSM Modules
+        SAFEConnect: A Dual-Function Emergency Alert System
+        Using Arduino Nano, GPS, and GSM Modules
       </h3>
 
       <p>
@@ -275,22 +1012,29 @@ I’ve worked on building, testing, debugging, and deploying software and AI sol
         Development and Research), Volume 10.
       </p>
 
-      <a href="https://ijsdr.org/viewpaperforall.php?paper=IJSDR2504360"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="pub-btn">
+      <a
+        href="https://ijsdr.org/viewpaperforall.php?paper=IJSDR2504360"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pub-btn"
+      >
         Read Paper
       </a>
+
     </div>
   </div>
 
-  <!-- MEDM Technical Article -->
+  <!-- MEDM ARTICLE -->
   <div class="publication-card">
-    <img src="MEDM.png"
-         alt="MEDM fall detection and emergency monitoring system"
-         loading="lazy">
+
+    <img
+      src="MEDM.png"
+      alt="MEDM fall detection and emergency monitoring system"
+      loading="lazy"
+    >
 
     <div class="publication-content">
+
       <h3>
         MEDM Safety System: Real-Time Fall Detection with
         Pose-Based Stillness Confirmation and Emergency Escalation
@@ -299,62 +1043,97 @@ I’ve worked on building, testing, debugging, and deploying software and AI sol
       <p>
         A technical article exploring a computer vision-based
         fall detection system combining X3D-S action recognition,
-        YOLOv8 pose estimation, stillness confirmation, and
+        YOLOv8 pose estimation, stillness confirmation and
         timed emergency escalation.
       </p>
 
-      <a href="https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fmedium.com%2F%40ritikapoojary003%2Fmedm-safety-system-building-an-ai-powered-medical-emergency-detection-system-91cea7b1cc71&urlhash=tj4-&mt=VcfkohGPtf58EvJFRivvjugDuaXAlsxKSlkebO-pQx2ungt6hKFUWNYQNc2W45dRKWb_VJoPmaHiRJBocRNdeFeZ5OIw&isSdui=true&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Blspw3WSCRSaVNlwDbeOZIA%3D%3D"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="pub-btn">
+      <a
+        href="https://medium.com/@ritikapoojary003/medm-safety-system-building-an-ai-powered-medical-emergency-detection-system-91cea7b1cc71"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pub-btn"
+      >
         Read Article on Medium
       </a>
+
     </div>
   </div>
 
-  <!-- The Half Perspective -->
+  <!-- BOOK -->
   <div class="publication-card">
-    <img src="book.jpg"
-         alt="The Half Perspective book cover"
-         loading="lazy">
+
+    <img
+      src="book.jpg"
+      alt="The Half Perspective book cover"
+      loading="lazy"
+    >
 
     <div class="publication-content">
+
       <h3>
         The Half Perspective: Rules of Human Nature We Often Miss
       </h3>
 
       <p>
-        A heartfelt reflection on life, emotions, and human nature,
-        blending real-life-inspired stories, emotional truths,
-        and soul-touching shayari. Kindle Edition available on Amazon.
+        A reflection on life, emotions and human nature,
+        blending real-life-inspired stories, emotional truths
+        and shayari. Kindle Edition available on Amazon.
       </p>
 
-      <a href="https://www.amazon.in/Half-Perspective-RULES-HUMAN-NATURE-ebook/dp/B0FHG3PX72/"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="pub-btn">
+      <a
+        href="https://www.amazon.in/Half-Perspective-RULES-HUMAN-NATURE-ebook/dp/B0FHG3PX72/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="pub-btn"
+      >
         View on Amazon
       </a>
+
     </div>
   </div>
+
 </section>
 
-</main>  <footer id="contact">
+</main>
+
+<!-- FOOTER -->
+<footer id="contact">
+
   <div class="footer-content">
-    <p>© 2026 Ritika Poojary | Software Developer</p>
+
+    <p>© 2026 Ritika Poojary | AI/ML Engineer &amp; Full Stack Developer</p>
+
     <p>
       Phone: +91 9136703366 <br>
       Location: Navi Mumbai, India
     </p>
+
     <p>
-      <a href="mailto:ritikapoojary003@gmail.com">ritikapoojary003@gmail.com</a> |
-      <a href="https://github.com/webritgithub" target="_blank" rel="noopener noreferrer">GitHub</a> |
-      <a href="https://www.linkedin.com/in/ritika-poojary" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:ritikapoojary003@gmail.com">
+        ritikapoojary003@gmail.com
+      </a>
+      |
+      <a
+        href="https://github.com/webritgithub"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        GitHub
+      </a>
+      |
+      <a
+        href="https://www.linkedin.com/in/ritika-poojary"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+      </a>
     </p>
+
   </div>
+
 </footer>
 
-</div></body></html>
-
-
-
+</div>
+</body>
+</html>
